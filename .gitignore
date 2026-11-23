@@ -8,3 +8,4 @@ tmp/
 tests/outputs/*
 project/docs/*
 mkdocs_html/
+/issues
