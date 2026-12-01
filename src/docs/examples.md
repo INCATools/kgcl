@@ -89,7 +89,7 @@ type: SynonymReplacement
 old_value: cell nucleus
 new_value: cell NUCLEUS
 about_node: GO:0005634
-about_node_representation: label
+about_node_representation: curie
 ```
 
 ## Definitions

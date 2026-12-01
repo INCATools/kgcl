@@ -191,9 +191,22 @@ CASES: List[CASE] = [
         SynonymReplacement(
             id=UID,
             about_node=NUCLEUS,
-            about_node_representation="label",
+            about_node_representation="curie",
             old_value="cell nucleus",
             new_value="cell NUCLEUS",
+        ),
+        None,
+    ),
+    (
+        f"change exact synonym 'cell nucleus' for {NUCLEUS} to 'cell NUCLEUS'",
+        f"change exact synonym 'cell nucleus' for {NUCLEUS_URI} to 'cell NUCLEUS'",
+        SynonymReplacement(
+            id=UID,
+            about_node=NUCLEUS,
+            about_node_representation="curie",
+            old_value="cell nucleus",
+            new_value="cell NUCLEUS",
+            qualifier="exact",
         ),
         None,
     ),
