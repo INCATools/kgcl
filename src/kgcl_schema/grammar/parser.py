@@ -248,6 +248,7 @@ def parse_change_synonym(tree, id):
     new_token = extract(tree, "new_synonym")
     new_value, _ = get_entity_representation(new_token)
     qualifier_token = extract(tree, "synonym_qualifier")
+    language_token = extract(tree, "language")
     
     return SynonymReplacement(
         id=id,
@@ -256,6 +257,7 @@ def parse_change_synonym(tree, id):
         new_value=new_value,
         old_value=old_value,
         qualifier=qualifier_token,
+        language=language_token,
     )
 
 

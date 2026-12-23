@@ -567,4 +567,17 @@ CASES: List[CASE] = [
         ),
         None,
     ),
+    (
+        f"change synonym 'a'@fr for {NUCLEUS} to 'b'",
+        f"change synonym 'a'@fr for {NUCLEUS_URI} to 'b'",
+        SynonymReplacement(
+            id=UID,
+            about_node=NUCLEUS,
+            about_node_representation="curie",
+            old_value="a",
+            new_value="b",
+            language="fr",
+        ),
+        None,
+    ),
 ]

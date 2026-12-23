@@ -392,3 +392,14 @@ Test_36:
     NUCLEUS'
   command_with_uri: change exact synonym 'cell nucleus' for http://purl.obolibrary.org/obo/GO_0005634
     to 'cell NUCLEUS'
+Test_37:
+  id: CHANGE:001
+  type: SynonymReplacement
+  old_value: a
+  new_value: b
+  about_node: GO:0005634
+  about_node_representation: curie
+  language: fr
+  command_with_curie: change synonym 'a'@fr for GO:0005634 to 'b'
+  command_with_uri: change synonym 'a'@fr for http://purl.obolibrary.org/obo/GO_0005634
+    to 'b'
