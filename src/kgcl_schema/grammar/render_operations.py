@@ -273,7 +273,6 @@ def render(kgcl_instance: Change) -> str:
 
         if language is not None:
             old_synonym = old_synonym + "@" + language
-            new_synonym = new_synonym + "@" + language
 
         if qualifier is not None:
             return (
