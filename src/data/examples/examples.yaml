@@ -87,25 +87,13 @@ Test_9:
     to 'cell NUCLEUS'
 Test_10:
   id: CHANGE:001
-  type: SynonymReplacement
-  old_value: cell nucleus
-  new_value: cell NUCLEUS
-  about_node: GO:0005634
-  about_node_representation: curie
-  qualifier: exact
-  command_with_curie: change exact synonym 'cell nucleus' for GO:0005634 to 'cell
-    NUCLEUS'
-  command_with_uri: change exact synonym 'cell nucleus' for http://purl.obolibrary.org/obo/GO_0005634
-    to 'cell NUCLEUS'
-Test_11:
-  id: CHANGE:001
   type: AddNodeToSubset
   about_node: GO:0005634
   about_node_representation: curie
   in_subset: foo
   command_with_curie: add GO:0005634 to subset foo
   command_with_uri: add http://purl.obolibrary.org/obo/GO_0005634 to subset foo
-Test_12:
+Test_11:
   id: CHANGE:001
   type: RemoveNodeFromSubset
   about_node: GO:0005634
@@ -113,35 +101,35 @@ Test_12:
   in_subset: foo
   command_with_curie: remove GO:0005634 from subset foo
   command_with_uri: remove http://purl.obolibrary.org/obo/GO_0005634 from subset foo
-Test_13:
+Test_12:
   id: CHANGE:001
   type: ClassCreation
   about_node: GO:9999999
   about_node_representation: curie
   command_with_curie: create GO:9999999
   command_with_uri: create http://purl.obolibrary.org/obo/GO_9999999
-Test_14:
+Test_13:
   id: CHANGE:001
   type: ObjectPropertyCreation
   about_node: BFO:0000050
   about_node_representation: curie
   command_with_curie: create object property BFO:0000050
   command_with_uri: create object property http://purl.obolibrary.org/obo/BFO_0000050
-Test_15:
+Test_14:
   id: CHANGE:001
   type: ClassDeletion
   about_node: GO:9999999
   about_node_representation: curie
   command_with_curie: delete class GO:9999999
   command_with_uri: delete class http://purl.obolibrary.org/obo/GO_9999999
-Test_16:
+Test_15:
   id: CHANGE:001
   type: ObjectPropertyDeletion
   about_node: BFO:0000050
   about_node_representation: curie
   command_with_curie: delete object property BFO:0000050
   command_with_uri: delete object property http://purl.obolibrary.org/obo/BFO_0000050
-Test_17:
+Test_16:
   id: CHANGE:001
   type: NodeCreation
   about_node: GO:9999999
@@ -149,7 +137,7 @@ Test_17:
   name: foo
   command_with_curie: create node GO:9999999 'foo'
   command_with_uri: TODO
-Test_18:
+Test_17:
   id: CHANGE:001
   type: EdgeCreation
   object_type: curie
@@ -161,7 +149,7 @@ Test_18:
   command_with_curie: create edge GO:0005634 BFO:0000050 GO:0009411
   command_with_uri: create edge http://purl.obolibrary.org/obo/GO_0005634 http://purl.obolibrary.org/obo/BFO_0000050
     http://purl.obolibrary.org/obo/GO_0009411
-Test_19:
+Test_18:
   id: CHANGE:001
   type: PlaceUnder
   object_type: curie
@@ -173,7 +161,7 @@ Test_19:
   command_with_curie: create edge GO:0005634 rdfs:subClassOf GO:0009411
   command_with_uri: create edge http://purl.obolibrary.org/obo/GO_0005634 http://www.w3.org/2000/01/rdf-schema#subClassOf
     http://purl.obolibrary.org/obo/GO_0009411
-Test_20:
+Test_19:
   id: CHANGE:001
   type: PredicateChange
   old_value: BFO:0000050
@@ -189,7 +177,7 @@ Test_20:
     object_representation: curie
   command_with_curie: change relationship between GO:0005635 and GO:0005634 from BFO:0000050
     to rdfs:subClassOf
-Test_21:
+Test_20:
   id: CHANGE:001
   type: PredicateChange
   old_value: rdfs:subClassOf
@@ -208,7 +196,7 @@ Test_21:
   command_with_uri: change relationship between http://purl.obolibrary.org/obo/GO_0005634
     and http://purl.obolibrary.org/obo/GO_0043231 from http://www.w3.org/2000/01/rdf-schema#subClassOf
     to http://purl.obolibrary.org/obo/BFO_0000050
-Test_22:
+Test_21:
   id: CHANGE:001
   type: RemoveUnder
   object_type: curie
@@ -220,7 +208,7 @@ Test_22:
   command_with_curie: delete edge GO:0005634 rdfs:subClassOf GO:0043231
   command_with_uri: delete edge http://purl.obolibrary.org/obo/GO_0005634 http://www.w3.org/2000/01/rdf-schema#subClassOf
     http://purl.obolibrary.org/obo/GO_0043231
-Test_23:
+Test_22:
   id: CHANGE:001
   type: EdgeDeletion
   object_type: curie
@@ -231,7 +219,7 @@ Test_23:
   predicate_type: curie
   command_with_curie: delete edge GO:0005635 BFO:0000050 GO:0005634
   command_with_uri: TODO
-Test_24:
+Test_23:
   id: CHANGE:001
   type: NodeDeepening
   old_value: GO:0043231
@@ -245,7 +233,7 @@ Test_24:
   new_object_type: curie
   command_with_curie: deepen GO:0005739 from GO:0043231 to GO:0005634
   command_with_uri: TODO
-Test_25:
+Test_24:
   id: CHANGE:001
   type: NodeShallowing
   old_value: GO:0005634
@@ -259,7 +247,7 @@ Test_25:
   new_object_type: curie
   command_with_curie: shallow GO:0005739 from GO:0005634 to GO:0043231
   command_with_uri: TODO
-Test_26:
+Test_25:
   id: CHANGE:001
   type: NewTextDefinition
   new_value: this is dummy description
@@ -267,7 +255,7 @@ Test_26:
   about_node_representation: curie
   command_with_curie: add definition 'this is dummy description' to GO:0005635
   command_with_uri: add definition 'this is dummy description' to http://purl.obolibrary.org/obo/GO_0005635
-Test_27:
+Test_26:
   id: CHANGE:001
   type: NodeTextDefinitionChange
   new_value: this is dummy description
@@ -276,21 +264,21 @@ Test_27:
   command_with_curie: change definition of GO:0005635 to 'this is dummy description'
   command_with_uri: change definition of http://purl.obolibrary.org/obo/GO_0005635
     to 'this is dummy description'
-Test_28:
+Test_27:
   id: CHANGE:001
   type: RemoveTextDefinition
   about_node: GO:0005634
   about_node_representation: curie
   command_with_curie: remove definition for GO:0005634
   command_with_uri: remove definition for http://purl.obolibrary.org/obo/GO_0005634
-Test_29:
+Test_28:
   id: CHANGE:001
   type: NodeObsoletion
   about_node: GO:0005634
   about_node_representation: curie
   command_with_curie: obsolete GO:0005634
   command_with_uri: obsolete http://purl.obolibrary.org/obo/GO_0005634
-Test_30:
+Test_29:
   id: CHANGE:001
   type: NodeObsoletionWithDirectReplacement
   about_node: GO:0005634
@@ -299,7 +287,7 @@ Test_30:
   command_with_curie: obsolete GO:0005634 with replacement GO:9999999
   command_with_uri: obsolete http://purl.obolibrary.org/obo/GO_0005634 with replacement
     http://purl.obolibrary.org/obo/GO_9999999
-Test_31:
+Test_30:
   id: CHANGE:001
   type: NewTextDefinition
   new_value: A bellow-shaped respiratory unit extending from the outer wall of the
@@ -314,7 +302,7 @@ Test_31:
   command_with_uri: add definition 'A bellow-shaped respiratory unit extending from
     the outer wall of the lung into a central air space.' to http://purl.obolibrary.org/obo/UBERON_0009058
     with xrefs PMID:12869615
-Test_32:
+Test_31:
   id: CHANGE:001
   type: NewSynonym
   new_value: edicula
@@ -327,7 +315,7 @@ Test_32:
     PMID:12625309
   command_with_uri: create related synonym 'edicula' for http://purl.obolibrary.org/obo/UBERON_0009058
     with xrefs PMID:12625309
-Test_33:
+Test_32:
   id: CHANGE:001
   type: NewSynonym
   new_value: edicula
@@ -340,7 +328,7 @@ Test_33:
     ISBN:0123456789
   command_with_uri: create synonym 'edicula' for http://purl.obolibrary.org/obo/UBERON_0009058
     with xrefs PMID:12625309, ISBN:0123456789
-Test_34:
+Test_33:
   id: CHANGE:001
   type: NodeMove
   old_value: GO:0043231
@@ -358,7 +346,7 @@ Test_34:
   command_with_uri: move http://purl.obolibrary.org/obo/GO_0005634 http://purl.obolibrary.org/obo/BFO_0000050
     http://purl.obolibrary.org/obo/GO_0043231 from http://purl.obolibrary.org/obo/GO_0043231
     to http://purl.obolibrary.org/obo/GO_0005739
-Test_35:
+Test_34:
   id: CHANGE:001
   type: NodeAnnotationChange
   old_value: old
@@ -375,7 +363,7 @@ Test_35:
     to "new"@fr
   command_with_uri: change annotation of http://purl.obolibrary.org/obo/GO_0005634
     with rdfs:comment from "old"@en to "new"@fr
-Test_36:
+Test_35:
   id: CHANGE:001
   type: NodeAnnotationChange
   old_value: '1'
@@ -392,3 +380,15 @@ Test_36:
     to "2"^^xsd:integer
   command_with_uri: change annotation of http://purl.obolibrary.org/obo/GO_0005634
     with rdfs:comment from "1"^^xsd:integer to "2"^^xsd:integer
+Test_36:
+  id: CHANGE:001
+  type: SynonymReplacement
+  old_value: cell nucleus
+  new_value: cell NUCLEUS
+  about_node: GO:0005634
+  about_node_representation: curie
+  qualifier: exact
+  command_with_curie: change exact synonym 'cell nucleus' for GO:0005634 to 'cell
+    NUCLEUS'
+  command_with_uri: change exact synonym 'cell nucleus' for http://purl.obolibrary.org/obo/GO_0005634
+    to 'cell NUCLEUS'

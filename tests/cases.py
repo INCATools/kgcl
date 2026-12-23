@@ -198,19 +198,6 @@ CASES: List[CASE] = [
         None,
     ),
     (
-        f"change exact synonym 'cell nucleus' for {NUCLEUS} to 'cell NUCLEUS'",
-        f"change exact synonym 'cell nucleus' for {NUCLEUS_URI} to 'cell NUCLEUS'",
-        SynonymReplacement(
-            id=UID,
-            about_node=NUCLEUS,
-            about_node_representation="curie",
-            old_value="cell nucleus",
-            new_value="cell NUCLEUS",
-            qualifier="exact",
-        ),
-        None,
-    ),
-    (
         f"add {NUCLEUS} to subset foo",
         f"add {NUCLEUS_URI} to subset foo",
         AddNodeToSubset(
@@ -564,6 +551,19 @@ CASES: List[CASE] = [
             new_value_type="literal",
             old_datatype="xsd:integer",
             new_datatype="xsd:integer",
+        ),
+        None,
+    ),
+    (
+        f"change exact synonym 'cell nucleus' for {NUCLEUS} to 'cell NUCLEUS'",
+        f"change exact synonym 'cell nucleus' for {NUCLEUS_URI} to 'cell NUCLEUS'",
+        SynonymReplacement(
+            id=UID,
+            about_node=NUCLEUS,
+            about_node_representation="curie",
+            old_value="cell nucleus",
+            new_value="cell NUCLEUS",
+            qualifier="exact",
         ),
         None,
     ),
